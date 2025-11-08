@@ -1,0 +1,200 @@
+/* ===== FONT & SCROLL ===== */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #fff5f7; /* pink lembut */
+  color: #4a148c; /* ungu lembut untuk teks */
+  padding-top: 70px; /* supaya konten tidak tertutup navbar */
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background-color: #ffe6eb !important; /* pink pastel */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .navbar-brand {
+  color: #c2185b !important; /* pink tua */
+  font-weight: 600;
+}
+
+.navbar .nav-link {
+  color: #c2185b !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+  color: #ad1457 !important;
+}
+
+/* ===== HERO SECTION ===== */
+#hero {
+  background: linear-gradient(
+    135deg,
+    #ffe6eb,
+    #e3f2fd
+  ); /* gradasi pink ke biru muda */
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+#hero img {
+  border-radius: 50%;
+  border: 5px solid #f8bbd0; /* garis pink muda di sekitar foto */
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+}
+
+#hero h1 {
+  color: #ad1457;
+  font-size: 2.5rem;
+  margin-top: 1rem;
+}
+
+#hero p {
+  color: #6a1b9a;
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+#hero .btn-primary {
+  background-color: #c2185b;
+  border-color: #c2185b;
+  border-radius: 10px;
+  padding: 10px 20px;
+}
+
+#hero .btn-primary:hover {
+  background-color: #ad1457;
+  border-color: #ad1457;
+}
+
+/* ===== ABOUT SECTION ===== */
+#about {
+  background-color: #fff5f7;
+  padding: 80px 0;
+}
+
+#about h2 {
+  color: #ad1457;
+  margin-bottom: 20px;
+}
+
+#about p {
+  color: #4a148c;
+}
+
+#about img {
+  border-radius: 15px;
+  max-height: 400px;
+  object-fit: cover;
+  border: 3px solid #f8bbd0;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== PROJECTS SECTION ===== */
+#projects {
+  background-color: #e3f2fd; /* biru muda lembut */
+  padding: 80px 0;
+}
+
+#projects h2 {
+  color: #6a1b9a;
+  margin-bottom: 30px;
+}
+
+.card {
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border-radius: 15px;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.card-title {
+  color: #ad1457;
+  font-weight: 600;
+}
+
+.card-text {
+  color: #4a148c;
+}
+
+/* ===== CONTACT SECTION ===== */
+#contact {
+  background-color: #fff5f7;
+  padding: 80px 0;
+}
+
+#contact h2 {
+  color: #ad1457;
+  margin-bottom: 30px;
+}
+
+#contact .form-label {
+  color: #6a1b9a;
+}
+
+#contact input,
+#contact textarea {
+  border: 1px solid #f8bbd0;
+  border-radius: 10px;
+  background-color: #fff;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+  border-color: #c2185b;
+  box-shadow: 0 0 4px rgba(194, 24, 91, 0.3);
+}
+
+#contact .btn-primary {
+  background-color: #c2185b;
+  border-color: #c2185b;
+  border-radius: 10px;
+}
+
+#contact .btn-primary:hover {
+  background-color: #ad1457;
+  border-color: #ad1457;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #c2185b;
+  color: #fff;
+  padding: 20px 0;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+footer a:hover {
+  opacity: 0.8;
+}
